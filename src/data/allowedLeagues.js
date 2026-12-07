@@ -1,0 +1,51 @@
+export const ALLOWED_LEAGUES = [
+  {
+    id: "tz-nbc",
+    name: "NBC Premier League",
+    country: "Tanzania",
+    region: "Afrika",
+    priority: 1,
+  },
+  {
+    id: "za-psl",
+    name: "Betway Premiership",
+    country: "South Africa",
+    region: "Afrika",
+    priority: 2,
+  },
+  {
+    id: "eg-epl",
+    name: "Egyptian Premier League",
+    country: "Egypt",
+    region: "Afrika",
+    priority: 3,
+  },
+  {
+    id: "caf-cl",
+    name: "CAF Champions League",
+    country: "Africa",
+    region: "Afrika",
+    priority: 4,
+  },
+  {
+    id: "eng-epl",
+    name: "Premier League",
+    country: "England",
+    region: "Ulaya",
+    priority: 5,
+  },
+  {
+    id: "esp-laliga",
+    name: "La Liga",
+    country: "Spain",
+    region: "Ulaya",
+    priority: 6,
+  },
+  {
+    id: "uefa-ucl",
+    name: "UEFA Champions League",
+    country: "Europe",
+    region: "Ulaya",
+    priority: 7,
+  },
+];
